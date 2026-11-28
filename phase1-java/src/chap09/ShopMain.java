@@ -20,9 +20,15 @@ public class ShopMain {
                 new Drink("オレンジジュース", 200, 500)
         };
         
+        int discountedTotal = 0;
         for (Discountable item : saleItems) {
-            System.out.println("割引後：" + item.discountedPrice() + "円");
+            int price = item.discountedPrice();
+            System.out.println("割引後：" + price + "円");
+            discountedTotal += price;
         }
+        
+        System.out.println("割引後合計：" + discountedTotal + "円");
+        
 
      }
 

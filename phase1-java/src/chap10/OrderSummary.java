@@ -7,7 +7,7 @@ public class OrderSummary {
         int[] prices = {150, 100, 300};
 
         int total = 0;
-        for (int i = 0; i <= items.length; i++) {
+        for (int i = 0; i < items.length; i++) {
             System.out.println(items[i] + "：" + prices[i] + "円");
             total = total + prices[i];
         }

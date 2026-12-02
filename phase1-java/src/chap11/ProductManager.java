@@ -15,6 +15,7 @@ public class ProductManager {
 
         int total = 0;
         int maxPrice = 0; 
+        String maxName = "";
         
         String searchName = "バナナ";
         boolean isFound = false;
@@ -25,17 +26,22 @@ public class ProductManager {
             
             if(p.getName().equals(searchName)) {
             isFound = true;
+            
+            }
+            
+            if (p.getPrice() > maxPrice) {
+            maxPrice = p.getPrice();
+            maxName = p.getName();
+            
+            }
+            
         }
-    }
 
-        System.out.println("商品数:" + list.size() + "個");
-        System.out.println("合計金額:" + total + "円");
-        System.out.println("最高額:" + maxPrice + "円");
+        System.out.println("商品数:" + list.size() + "件");
+        System.out.println("合計:" + total + "円");
+        System.out.println("最高額:" + maxName + "(" + maxPrice + "円)");
+        System.out.println(isFound);
         
-        if (isFound) {
-            System.out.println(searchName + "はリストにあります。");
-        } else {
-            System.out.println(searchName + "はリストにありません。");
-        }
-    }
+     }
+        
 }

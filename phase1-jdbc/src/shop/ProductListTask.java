@@ -45,4 +45,7 @@ public class ProductListTask {
         System.out.println("合計：" + total + "円");
         }
     }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 5551b7184ba479180581a277ec3aa9c28176243d

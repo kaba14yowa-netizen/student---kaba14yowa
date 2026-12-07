@@ -13,7 +13,7 @@ public class ProductRegisterTask {
 
         String url = "jdbc:mysql://localhost:3306/shop";
         String user = "root";
-        String password = "10011030Yw-";
+        String password = "pass";
 
         try (Connection conn = DriverManager.getConnection(url, user, password)) {
 

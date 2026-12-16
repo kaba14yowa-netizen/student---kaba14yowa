@@ -11,7 +11,7 @@ public class ProductListTask {
 
     static final String URL = "jdbc:mysql://localhost:3306/shop";
     static final String USER = "root";
-    static final String PASSWORD = "10011030Yw-";
+    static final String PASSWORD = "pass";
 
     public static void main(String[] args) {
         String sql = "SELECT id, name, category, price FROM products ORDER BY id";
@@ -45,7 +45,3 @@ public class ProductListTask {
         System.out.println("合計：" + total + "円");
         }
     }
-<<<<<<< HEAD
-
-=======
->>>>>>> 5551b7184ba479180581a277ec3aa9c28176243d

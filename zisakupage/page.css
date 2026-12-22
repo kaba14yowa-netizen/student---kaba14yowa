@@ -1,0 +1,22 @@
+.header {
+  background-color: #062656;
+  padding: 10px;
+  font-weight: bold;
+  color: #ffffff;}
+
+.container{
+  background-color: #ffffff;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 5px;
+}
+
+.box{
+  background-color: #f9f9f9;
+  padding: 20px;
+  width:200px;
+  border-radius: 5px;
+  justify-content: center;
+}

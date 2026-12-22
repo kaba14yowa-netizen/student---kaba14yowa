@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>商品管理ページ</title>
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+<div class="header">
+  <h1>商品管理ページ</h1>
+  <a href="add_product.html">ホーム</a>
+  <a href="add_product.html">商品一覧</a>
+</div>
+
+  <h2>商品一覧</h2>
+
+  <div class="container">
+    <div class="box"><p>🍎</p><p>りんご</p><p>150円</p></div>
+    <div class="box"><p>🍌</p><p>バナナ</p><p>100円</p></div>
+  </div>
+
+
+  <table>
+    <tbody id="productList">  
+    <tr>
+        <th>ID</th>
+        <th>商品名</th>
+        <th>価格</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>リンゴ</td>
+        <td>150円</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>バナナ</td>
+        <td>100円</td>
+    </tr>
+    </tbody>
+     </table>
+
+<br>
+
+<form>
+    <label for="product_name">商品名:</label><br>
+    <input type="text" id="productName"><br>
+    <label for="price">価格:</label><br>
+    <input type="number" id="price" name="price"><br>
+    <label for="purpose">カテゴリ</label><br>
+    <select id="purpose" name="purpose">
+        <option value="food">食品</option>
+        <option value="drink">飲料</option>
+        <option value="clothing">果物</option>
+    </select><br>
+    <p><button id="addButton" type="button">登録する</button></p>
+           <p>件数：<span id="count">2</span></p>
+           <p>合計金額：<span id="total">250</span>円</p>
+
+  </form>
+    
+<script src="page.js"></script>
+</body>
+</html>

@@ -11,8 +11,8 @@ public class ProductListTask {
 
     static final String URL = "jdbc:mysql://localhost:3306/shop";
     static final String USER = "root";
-    static final String PASSWORD = "pass";
-
+    static final String PASSWORD = System.getenv("DB_PASSWORD");
+    
     public static void main(String[] args) {
         String sql = "SELECT id, name, category, price FROM products ORDER BY id";
 

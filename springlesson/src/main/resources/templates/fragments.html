@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>共通部品</title>
+</head>
+<body>
+    <header th:fragment="siteHeader">
+        <h1>MyShop</h1>
+        <hr>
+    </header>
+
+    <footer th:fragment="siteFooter">
+        <hr>
+        <p th:text="'件数(全' + ${count} + '件）'"></p>
+    </footer>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>MyShop</title>
+</head>
+<body>
+    <header th:replace="~{fragments :: siteHeader}"></header>
+    <hr>
+
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>商品名</th>
+            <th>価格</th>
+            <th>在庫</th>
+        </tr>
+
+        <tr th:each="product : ${products}">
+            <td th:text="${product.id}"></td>
+            <td th:text="${product.name}"></td>
+            <td th:text="${product.price} + '円'"></td>
+            <td th:text="${product.stock == 0 ? '品切れ' : product.stock + '個'}"></td>
+        </tr>
+    </table>
+
+    <hr>
+        <footer th:replace="~{fragments :: siteFooter}"></footer>
+</body>
+</html>

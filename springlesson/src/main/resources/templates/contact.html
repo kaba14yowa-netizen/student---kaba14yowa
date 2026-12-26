@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>お問い合わせ</title>
+</head>
+<body>
+    <h1>お問い合わせ</h1>
+
+    <form th:action="@{/contact}" th:object="${contactForm}" method="post">
+        <p>
+            <label>お名前：<input type="text" th:field="*{name}"></label><br>
+            <span th:errors="*{name}" style="color: red"></span>
+        </p>
+        <p>
+            <label>ニックネーム：<input type="text" th:field="*{nickname}"></label><br>
+            <span th:errors="*{nickname}" style="color: red"></span>
+        </p>
+        <P>
+            <label>年齢：<input type="text" th:field="*{age}"></label>
+            <span th:errors="*{age}" style="color: red"></span>
+        </P>
+        <p>
+            <label>メールアドレス：<input type="text" th:field="*{email}"></label><br>
+            <span th:errors="*{email}" style="color: red"></span>
+        </p>
+        <p>
+            <label>お問い合わせ内容：<br>
+            <textarea th:field="*{message}" rows="5" cols="40"></textarea></label><br>
+            <span th:errors="*{message}" style="color: red"></span>
+        </p>
+        <button type="submit">送信する</button>
+    </form>
+</body>
+</html>
